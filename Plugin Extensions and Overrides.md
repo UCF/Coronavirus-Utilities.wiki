@@ -1,18 +1,7 @@
-The {{My Project}} provides built-in compatibility for the plugins listed below.  The extensions or overrides provided by this plugin are also noted:
+The Coronavirus Utilities plugin provides built-in compatibility for the plugins listed below.  The extensions or overrides provided by this plugin are also noted:
 
-## {{Plugin 1}}
-- {{Feature 1, e.g. "Adds X layout for Y post type".  Include screenshot, example usage, and/or link to plugin documentation if relevant.}}
-- {{Feature 2}}
-- {{Feature 3}}
+## Advanced Custom Fields PRO
+- Adds two custom WYSIWYG field toolbars: "Inline Text" (allows bold, italic styles), and "Email Content" (bold, italic, links, lists).  "Inline Text" is intended for use in the email editor's article deck fields; "Email Content" is intended for email paragraph rows.
 
-## {{Plugin 2}}
-- {{Feature 1}}
-- {{Feature 2}}
-- {{Feature 3}}
-
-## {{Plugin 3}}
-- {{Feature 1}}
-- {{Feature 2}}
-- {{Feature 3}}
-
-{{Modify and add to this list as needed}}
+## WordPress SEO (Yoast)
+- The utility function `Coronavirus\Utils\Includes\Post\get_thumbnail_id()` for posts will return a post's thumbnail ID, falling back to a social banner image (Twitter, then Facebook), if defined.
