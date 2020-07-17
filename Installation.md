@@ -17,7 +17,6 @@ The [Coronavirus Child Theme](https://github.com/UCF/Coronavirus-Child-Theme/) *
 These plugins *must* be activated for Coronavirus Utilities to function properly.
 
 - Advanced Custom Fields PRO
-- [UCF Email Editor Plugin](https://github.com/UCF/UCF-Email-Editor-Plugin)
 
 ### Supported plugins
 The plugins listed below are extended upon in this plugin--this may include custom layouts for feeds, additional functionality, etc.  These plugins are not technically required on sites running this plugin, and shouldn't be activated on sites that don't require their features.  A plugin does not have to be listed here to be compatible with Coronavirus Utilities.
